@@ -3,8 +3,10 @@
 
 ## 交付材料
 
+[下载答辩与三阶段报告完整包](reports/CARE-50K_答辩与三阶段报告.zip) · [仅下载三阶段 Word 报告和配图](reports/word/CARE-50K_三阶段报告与配图.zip)
+
 - [答辩演示文稿，含逐页备注](reports/defense/CARE-50K.pptx) · [在线预览 PDF](reports/defense/CARE-50K.pdf)
-- [逐页答辩讲稿](reports/defense/CARE-50K_讲稿.docx)
+- [逐页答辩讲稿](reports/defense/CARE-50K_讲稿.docx) · [打印版讲稿 PDF](reports/defense/CARE-50K_讲稿.pdf)
 - [开题](reports/word/stage1_开题报告.docx)、[中期](reports/word/stage2_中期报告.docx)、[结题](reports/word/stage3_结题报告.docx)
 - [完整实验和复核说明](reports/fusion_experiment.md)、[冻结配置](reports/fusion_lock.json)、[独立测试结果](reports/fusion_metrics.json)、[逐条排名](reports/fusion_test.csv)
 
