@@ -1,0 +1,161 @@
+{
+  "source": "UAlign published USPTO-MIT / USPTO-FULL predictions; no USPTO-50K test data",
+  "n_records": 47995,
+  "n_train": 38396,
+  "n_valid": 9599,
+  "split": "deterministic first 80% / last 20% by published shard order",
+  "ablations": {
+    "base": {
+      "features": [
+        "logit"
+      ],
+      "best_iteration": 2,
+      "train_baseline": {
+        "1": 21527,
+        "3": 27864,
+        "5": 29822,
+        "10": 31588
+      },
+      "train_reranked": {
+        "1": 21210,
+        "3": 27841,
+        "5": 29822,
+        "10": 31588
+      },
+      "valid_baseline": {
+        "1": 4767,
+        "3": 6318,
+        "5": 6792,
+        "10": 7265
+      },
+      "valid_reranked": {
+        "1": 4770,
+        "3": 6318,
+        "5": 6792,
+        "10": 7265
+      },
+      "valid_delta_top3": 0,
+      "feature_importance_gain": {
+        "logit": 162532
+      },
+      "model_file": "models\\rerank\\base.txt"
+    },
+    "+compose": {
+      "features": [
+        "logit",
+        "logit_gap1",
+        "logit_gap_prev",
+        "logit_z",
+        "atom_count_diff",
+        "atom_count_signed",
+        "elem_l1",
+        "elem_missing",
+        "elem_extra",
+        "charge_cand",
+        "charge_diff"
+      ],
+      "best_iteration": 1,
+      "train_baseline": {
+        "1": 21527,
+        "3": 27864,
+        "5": 29822,
+        "10": 31588
+      },
+      "train_reranked": {
+        "1": 21527,
+        "3": 27864,
+        "5": 29822,
+        "10": 31588
+      },
+      "valid_baseline": {
+        "1": 4767,
+        "3": 6318,
+        "5": 6792,
+        "10": 7265
+      },
+      "valid_reranked": {
+        "1": 4767,
+        "3": 6318,
+        "5": 6792,
+        "10": 7265
+      },
+      "valid_delta_top3": 0,
+      "feature_importance_gain": {
+        "logit": 73,
+        "logit_gap1": 3439,
+        "logit_gap_prev": 0,
+        "logit_z": 75938,
+        "atom_count_diff": 0,
+        "atom_count_signed": 0,
+        "elem_l1": 0,
+        "elem_missing": 0,
+        "elem_extra": 0,
+        "charge_cand": 0,
+        "charge_diff": 0
+      },
+      "model_file": "models\\rerank\\+compose.txt"
+    },
+    "+structure": {
+      "features": [
+        "logit",
+        "logit_gap1",
+        "logit_gap_prev",
+        "logit_z",
+        "atom_count_diff",
+        "atom_count_signed",
+        "elem_l1",
+        "elem_missing",
+        "elem_extra",
+        "charge_cand",
+        "charge_diff",
+        "n_fragments",
+        "n_frag_diff",
+        "valid"
+      ],
+      "best_iteration": 1,
+      "train_baseline": {
+        "1": 21527,
+        "3": 27864,
+        "5": 29822,
+        "10": 31588
+      },
+      "train_reranked": {
+        "1": 21527,
+        "3": 27864,
+        "5": 29822,
+        "10": 31588
+      },
+      "valid_baseline": {
+        "1": 4767,
+        "3": 6318,
+        "5": 6792,
+        "10": 7265
+      },
+      "valid_reranked": {
+        "1": 4767,
+        "3": 6318,
+        "5": 6792,
+        "10": 7265
+      },
+      "valid_delta_top3": 0,
+      "feature_importance_gain": {
+        "logit": 73,
+        "logit_gap1": 3439,
+        "logit_gap_prev": 0,
+        "logit_z": 75938,
+        "atom_count_diff": 0,
+        "atom_count_signed": 0,
+        "elem_l1": 0,
+        "elem_missing": 0,
+        "elem_extra": 0,
+        "charge_cand": 0,
+        "charge_diff": 0,
+        "n_fragments": 0,
+        "n_frag_diff": 0,
+        "valid": 0
+      },
+      "model_file": "models\\rerank\\+structure.txt"
+    }
+  },
+  "isolation": "test predictions and test GT never read by this script"
+}

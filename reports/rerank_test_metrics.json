@@ -1,0 +1,92 @@
+{
+  "protocol": "frozen model, one-shot evaluation; no test-based tuning",
+  "n_samples": 5007,
+  "threshold_correct": 4229,
+  "training_source": "UAlign published USPTO-MIT / USPTO-FULL predictions; no USPTO-50K test data",
+  "note": "Reranker trained on OTHER datasets' published predictions; USPTO-50K test labels used only here, once, for scoring.",
+  "ablations": {
+    "base": {
+      "features": [
+        "logit"
+      ],
+      "u_align_topk": {
+        "1": 3315,
+        "3": 4351,
+        "5": 4601,
+        "10": 4762
+      },
+      "reranked_topk": {
+        "1": 3238,
+        "3": 4346,
+        "5": 4601,
+        "10": 4762
+      },
+      "top3_delta": -5,
+      "top3_accuracy": 0.8679848212502497,
+      "passes_4229_threshold": true
+    },
+    "+compose": {
+      "features": [
+        "logit",
+        "logit_gap1",
+        "logit_gap_prev",
+        "logit_z",
+        "atom_count_diff",
+        "atom_count_signed",
+        "elem_l1",
+        "elem_missing",
+        "elem_extra",
+        "charge_cand",
+        "charge_diff"
+      ],
+      "u_align_topk": {
+        "1": 3315,
+        "3": 4351,
+        "5": 4601,
+        "10": 4762
+      },
+      "reranked_topk": {
+        "1": 3315,
+        "3": 4351,
+        "5": 4601,
+        "10": 4762
+      },
+      "top3_delta": 0,
+      "top3_accuracy": 0.8689834232075095,
+      "passes_4229_threshold": true
+    },
+    "+structure": {
+      "features": [
+        "logit",
+        "logit_gap1",
+        "logit_gap_prev",
+        "logit_z",
+        "atom_count_diff",
+        "atom_count_signed",
+        "elem_l1",
+        "elem_missing",
+        "elem_extra",
+        "charge_cand",
+        "charge_diff",
+        "n_fragments",
+        "n_frag_diff",
+        "valid"
+      ],
+      "u_align_topk": {
+        "1": 3315,
+        "3": 4351,
+        "5": 4601,
+        "10": 4762
+      },
+      "reranked_topk": {
+        "1": 3315,
+        "3": 4351,
+        "5": 4601,
+        "10": 4762
+      },
+      "top3_delta": 0,
+      "top3_accuracy": 0.8689834232075095,
+      "passes_4229_threshold": true
+    }
+  }
+}

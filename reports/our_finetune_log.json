@@ -1,0 +1,33 @@
+{
+  "source_checkpoint": "./data/upstream/ualign/drive/checkpoints/USPTO-50K/class_known.pth",
+  "source_checkpoint_sha256": "4e68f21fa8d81c9b57ef70c455615dd237f88af633e7343ed4fa2a2e7c202cef",
+  "init": "official class_known.pth (transfer learning / fine-tune)",
+  "data_isolation": "train split for updates; val split for selection; test NEVER loaded",
+  "missing_keys": [],
+  "unexpected_keys": [],
+  "seed": 2026,
+  "epochs": 1,
+  "batch_size": 48,
+  "lr": 1e-06,
+  "gamma": 0.99,
+  "aug_prob": 0.5,
+  "label_smoothing": 0.0,
+  "model_arch": {
+    "dim": 512,
+    "n_layer": 8,
+    "heads": 8,
+    "negative_slope": 0.2,
+    "dropout": 0.1
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.8242893747860294,
+      "val_teacher_forced_sequence_acc": 0.6514697074890137
+    }
+  ],
+  "frozen": "encoder including batch norm statistics",
+  "base_val_teacher_forced_sequence_acc": 0.6490702033042908,
+  "best_epoch": 1,
+  "best_val_teacher_forced_sequence_acc": 0.6514697074890137
+}

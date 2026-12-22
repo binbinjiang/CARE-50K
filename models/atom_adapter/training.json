@@ -1,0 +1,16 @@
+{
+  "n_train": 40004,
+  "steps": 834,
+  "mean_token_loss": 0.011490454989970087,
+  "parameters": 35232,
+  "seed": 2026,
+  "batch_size": 48,
+  "lr": 0.0003,
+  "epochs": 1,
+  "rank": 32,
+  "augmentation": 0.5,
+  "train_sha256": "5d3e9792730c872e1661f9432d0abfa6fc7951e4939bdea361619a00126ee8c2",
+  "adapter_sha256": "407361538e432fd05a8389070d63dcdce4638a2ff9c63d5ac95b385e118d2f0c",
+  "base_sha256": "c60ae448bbbc82eec00d9da99cad53fb4bdb2b990f5bb0e14120aa1a9313dfdb",
+  "script_sha256": "9072306a79074a70564f7546de2e817426b102853a94a08068197b9fb8ab4880"
+}

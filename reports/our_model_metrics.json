@@ -1,0 +1,46 @@
+{
+  "model": "OUR fine-tuned UAlign class-known checkpoint",
+  "source_predictions": ".\\predictions\\our_model",
+  "checkpoint": ".\\models\\our_model\\our_class_known.pth",
+  "upstream_args": {
+    "checkpoint_sha256": "c60ae448bbbc82eec00d9da99cad53fb4bdb2b990f5bb0e14120aa1a9313dfdb",
+    "data_sha256": "d228d63cfd59d4b1e89f3095b3242ae0f4c99c7d9aeeaf53700e6a1c978ae794",
+    "seed": 2026,
+    "beams": 10,
+    "max_len": 400,
+    "rdkit": "2023.09.6",
+    "torch": "2.1.2+cu121",
+    "script_sha256": "521e37f81d319834f0fd61c2e3d95999c4b80dbc27935b00b40c00b5f233602b",
+    "command": "python scripts/gpu_decode.py test",
+    "gap": 0,
+    "extra_view_rows": 0
+  },
+  "scorer_sha256": "94b4259d8cd0be0e171684bb426afc081e2abf328d9581ad5fd71f929ded3056",
+  "backend": "RDKit.js WASM",
+  "midterm_split_verified": false,
+  "scope": "numerical criteria only; published comparator values",
+  "denominator": 5007,
+  "alignment_audit": {
+    "n_predictions": 5007,
+    "n_frozen_rows": 5007,
+    "query_exact_match": 5007,
+    "class_match": 5007,
+    "idx_sequential_match": 5007
+  },
+  "topk_correct": {
+    "1": 3320,
+    "3": 4365,
+    "5": 4598,
+    "10": 4767
+  },
+  "top3_fraction": 0.87178,
+  "threshold_correct": 4229,
+  "relative_gain_vs_MEGAN_pct": 6.3146,
+  "relative_gain_vs_GraphRetro_pct": 6.9668,
+  "acceptance": {
+    "top3_at_least_4229": true,
+    "rel_gain_over_MEGAN_gt_3pct": true,
+    "rel_gain_over_GraphRetro_gt_3pct": true,
+    "PASS": true
+  }
+}

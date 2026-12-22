@@ -1,0 +1,25 @@
+# Large upstream assets (~2.6 GB) - reproducible via scripts/download_and_verify_upstream.sh
+data/upstream/ualign/drive/
+data/upstream/ualign/repo/
+
+# Node dependencies - reproducible via npm install in tools/rdkitjs
+tools/rdkitjs/node_modules/
+
+# Optional WSL-side venv if created inside the project
+.venv-wsl/
+
+# Scratch / logs / caches
+work/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.part
+*.log
+
+# Local-only midterm inputs (drop in when available)
+data/midterm/
+
+# Reranker experiment data - reproducible via scripts/build_rerank_data.py
+# (train_clean.jsonl ~45MB, canon caches ~50MB)
+data/rerank/
+data/upstream/g2e_readme.md

@@ -1,0 +1,11 @@
+{
+  "changed_tensors": 149,
+  "total_tensors": 304,
+  "encoder_changed": 0,
+  "decoder_changed": 144,
+  "sha256": {
+    "class_known.pth": "4e68f21fa8d81c9b57ef70c455615dd237f88af633e7343ed4fa2a2e7c202cef",
+    "our_class_known.pth": "c60ae448bbbc82eec00d9da99cad53fb4bdb2b990f5bb0e14120aa1a9313dfdb"
+  },
+  "grouped_topk_non_tied_checks": 3
+}

@@ -1,0 +1,43 @@
+{
+  "dataset": "USPTO-50K / reaction class known / 5007 test samples",
+  "method": "UAlign official class-known precomputed predictions (author-provided)",
+  "denominator": 5007,
+  "official_evaluator_raw_slots": {
+    "top3_correct": 4351,
+    "top3_fraction": 0.8689834232075095,
+    "relative_gain_vs_MEGAN_pct": 5.973588196037749,
+    "relative_gain_vs_GraphRetro_pct": 6.623732908896884
+  },
+  "unified_scorer_raw_slots": {
+    "top3_correct": 4351,
+    "top3_fraction": 0.8689834232075095,
+    "relative_gain_vs_MEGAN_pct": 5.973588196037749,
+    "relative_gain_vs_GraphRetro_pct": 6.623732908896884
+  },
+  "unified_scorer_dedup": {
+    "top3_correct": 4353,
+    "top3_fraction": 0.8693828639904134,
+    "relative_gain_vs_MEGAN_pct": 6.02230048663579,
+    "relative_gain_vs_GraphRetro_pct": 6.6727440479035005
+  },
+  "acceptance": {
+    "required_top3_fraction_strictly_greater_than": 0.8446,
+    "minimum_correct_for_5007": 4229,
+    "midterm_correct": 4180,
+    "net_new_correct_vs_midterm_official_protocol": 171,
+    "margin_over_minimum_official_protocol": 122,
+    "strictly_greater_than_3pct_over_MEGAN": true,
+    "strictly_greater_than_3pct_over_GraphRetro": true,
+    "numeric_criteria_met": true
+  },
+  "evaluator_agreement": {
+    "official_vs_unified_raw_rank_disagreements": 0,
+    "official_vs_unified_raw_top3_disagreements": 0,
+    "dedup_vs_raw_rank_disagreements": 19,
+    "dedup_only_correct_ids": [
+      "000291",
+      "004004"
+    ]
+  },
+  "status": "NUMERIC_CRITERIA_MET_OFFICIAL_PROTOCOL; formal acceptance pending independent checkpoint re-inference and midterm split hash confirmation"
+}

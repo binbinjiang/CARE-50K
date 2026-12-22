@@ -1,0 +1,40 @@
+{
+  "official_vs_unified_raw": {
+    "per_sample_rank_disagreements": 0,
+    "per_sample_top3_disagreements": 0,
+    "note": "The two evaluators are independent implementations but use the same canonicalization backend and the same raw rank slots; zero disagreement confirms protocol parity."
+  },
+  "dedup_vs_raw": {
+    "per_sample_rank_disagreements": 19,
+    "top3_correct_gained_by_dedup": 2,
+    "samples": [
+      {
+        "id": "000291",
+        "source_patent_id": "US20120095064A1",
+        "gold_canonical": "CC(=O)CCl.CCOC(=O)C(C)(C)C(N)=S",
+        "top5_canonical_candidates": [
+          "CC(=O)CBr.CCOC(=O)C(C)(C)C(N)=S",
+          "CC(=O)CBr.CCOC(=O)C(C)(C)C(N)=S",
+          "CC(=O)C(C)=O.CCOC(=O)C(C)(C)C(N)=S",
+          "CC(=O)CCl.CCOC(=O)C(C)(C)C(N)=S",
+          "CCOC(=O)C(C)(C)C(=S)NC(C)=S"
+        ],
+        "reason": "Under the official raw-slot protocol a repeated canonical candidate occupies a Top-3 slot, pushing the correct set beyond rank 3. The unified scorer's dedup policy removes the duplicate and recovers the hit. Both policies are reported separately."
+      },
+      {
+        "id": "004004",
+        "source_patent_id": "US08658636B2",
+        "gold_canonical": "COC(=O)c1c(CN2CCC(=O)CC2)c(-c2cccc(C(F)(F)F)c2)nc2ccc(S(C)(=O)=O)cc12",
+        "top5_canonical_candidates": [
+          "CS(=O)(=O)c1ccc2nc(-c3cccc(C(F)(F)F)c3)c(CN3CCC4(CC3)OCCO4)c(C(=O)O)c2c1",
+          "CS(=O)(=O)c1ccc2nc(-c3cccc(C(F)(F)F)c3)c(CN3CCC4(CC3)OCCO4)c(C(=O)O)c2c1",
+          "CCOC1(OCC)CCN(Cc2c(-c3cccc(C(F)(F)F)c3)nc3ccc(S(C)(=O)=O)cc3c2C(=O)O)CC1",
+          "COC(=O)c1c(CN2CCC(=O)CC2)c(-c2cccc(C(F)(F)F)c2)nc2ccc(S(C)(=O)=O)cc12",
+          "COC1(OC)CCN(Cc2c(-c3cccc(C(F)(F)F)c3)nc3ccc(S(C)(=O)=O)cc3c2C(=O)O)CC1"
+        ],
+        "reason": "Under the official raw-slot protocol a repeated canonical candidate occupies a Top-3 slot, pushing the correct set beyond rank 3. The unified scorer's dedup policy removes the duplicate and recovers the hit. Both policies are reported separately."
+      }
+    ]
+  },
+  "duplicate_policy_decision": "The conservative official raw-slot number (4351) is used as the headline acceptance figure; the dedup number is reported as a secondary diagnostic only."
+}

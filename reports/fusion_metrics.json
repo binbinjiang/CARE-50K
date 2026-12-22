@@ -1,0 +1,74 @@
+{
+  "n": 5007,
+  "aligned": 5007,
+  "metrics": {
+    "previous": {
+      "1": 3320,
+      "3": 4365,
+      "5": 4598,
+      "10": 4767,
+      "mrr10": 0.772846665462004
+    },
+    "fresh_base": {
+      "1": 3320,
+      "3": 4365,
+      "5": 4598,
+      "10": 4767,
+      "mrr10": 0.772846665462004
+    },
+    "fusion": {
+      "1": 3345,
+      "3": 4367,
+      "5": 4601,
+      "10": 4800,
+      "mrr10": 0.7775419175059678
+    }
+  },
+  "vs_previous": {
+    "1": {
+      "gained": 181,
+      "lost": 156,
+      "net": 25,
+      "paired_exact_p": 0.19101178973607155
+    },
+    "3": {
+      "gained": 2,
+      "lost": 0,
+      "net": 2,
+      "paired_exact_p": 0.5
+    },
+    "5": {
+      "gained": 3,
+      "lost": 0,
+      "net": 3,
+      "paired_exact_p": 0.25
+    },
+    "10": {
+      "gained": 43,
+      "lost": 10,
+      "net": 33,
+      "paired_exact_p": 5.550520889130439e-06
+    }
+  },
+  "no_top3_regression": true,
+  "top3_margin": 138,
+  "relative_pct": {
+    "MEGAN": 6.363286520822076,
+    "GraphRetro": 7.015822020949813
+  },
+  "numerical_pass": true,
+  "top3_dedup": 4367,
+  "outside_overlap": {
+    "1": 3294,
+    "3": 4310,
+    "5": 4544,
+    "10": 4743,
+    "mrr10": 0.7756536796536797
+  },
+  "rows_with_new_candidates": 3632,
+  "changed_first": 483,
+  "hash": "8a7cc9fd7e918cec2282296d8020ee771453f9a5b4d0cd356f2f937b6644e931",
+  "wasm": "2026.09.2",
+  "midterm_split_verified": false,
+  "score_sha256": "fa9b3f7b280c37db473581b6a95db66dbbfe55f26b4cd850a0fcefc4e8490c74"
+}

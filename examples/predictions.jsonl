@@ -1,0 +1,2 @@
+{"id":"toy-1","product":"CCO","reaction_class":3,"model":"synthetic","candidates":[{"reactants":"CC.O","score":0.8},{"reactants":"CO","score":0.2}]}
+{"id":"toy-2","product":"CCN","reaction_class":2,"model":"synthetic","candidates":[{"reactants":"C.N","score":0.7},{"reactants":"CC.N","score":0.5}]}

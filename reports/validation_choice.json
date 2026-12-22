@@ -1,0 +1,14 @@
+{
+  "n": 1000,
+  "seed": 2026,
+  "top3": {
+    "base_one": 868,
+    "ft_one": 873,
+    "ft_extra": 843
+  },
+  "extra_rows": 715,
+  "script_sha256": "521e37f81d319834f0fd61c2e3d95999c4b80dbc27935b00b40c00b5f233602b",
+  "checkpoint_sha256": "c60ae448bbbc82eec00d9da99cad53fb4bdb2b990f5bb0e14120aa1a9313dfdb",
+  "validation_sha256": "9b80ebdee807a3215b641f6d156e8add2a4b76ca4fd6a9821886923e11c1f57d",
+  "gap": 0
+}

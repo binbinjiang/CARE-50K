@@ -1,0 +1,31 @@
+{
+  "n": 1000,
+  "split": "val",
+  "seed": 2026,
+  "base": "c60ae448bbbc82eec00d9da99cad53fb4bdb2b990f5bb0e14120aa1a9313dfdb",
+  "adapter": "407361538e432fd05a8389070d63dcdce4638a2ff9c63d5ac95b385e118d2f0c",
+  "val_sha256": "9b80ebdee807a3215b641f6d156e8add2a4b76ca4fd6a9821886923e11c1f57d",
+  "baseline": {
+    "1": 638,
+    "3": 873,
+    "5": 910,
+    "10": 946
+  },
+  "adapted": {
+    "1": 639,
+    "3": 870,
+    "5": 909,
+    "10": 946
+  },
+  "reranked": {
+    "1": 639,
+    "3": 873,
+    "5": 910,
+    "10": 946
+  },
+  "reranked_top1_gained": 13,
+  "reranked_top1_lost": 12,
+  "gained": 8,
+  "lost": 11,
+  "net": -3
+}

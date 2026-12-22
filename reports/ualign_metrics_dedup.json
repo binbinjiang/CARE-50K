@@ -1,0 +1,31 @@
+{
+  "n_samples": 5007,
+  "duplicate_policy": "unique",
+  "canonicalization": {
+    "backend": "wasm",
+    "rdkit_native_version": null,
+    "rdkitjs_wasm_version": "2026.09.2",
+    "atom_map_policy": "removed",
+    "fragment_order": "sorted by (length, lexicographic), UAlign canonical_smiles convention",
+    "stereochemistry": "preserved (isomeric SMILES)",
+    "invalid_smiles": "None",
+    "note": "Native CPython RDKit DLLs are blocked by the OS application-control policy; RDKit.js WASM from the same RDKit release family is used. Gold and predictions use the identical canonicalizer, so exact-match equivalence is unaffected."
+  },
+  "topk_correct": {
+    "1": 3315,
+    "3": 4353,
+    "5": 4604,
+    "10": 4762
+  },
+  "topk_fraction": {
+    "1": 0.6620730976632714,
+    "3": 0.8693828639904134,
+    "5": 0.9195126822448572,
+    "10": 0.951068504094268
+  },
+  "relative_improvement_over_MEGAN_pct": 6.02230048663579,
+  "relative_improvement_over_GraphRetro_pct": 6.6727440479035005,
+  "minimum_correct_for_strict_MEGAN_3pct": 4229,
+  "strictly_greater_than_3pct_over_both": true,
+  "warning": "Paper-baseline comparison only; true acceptance requires locked 5007 sample split, protocol match, verified inference, and provenance."
+}

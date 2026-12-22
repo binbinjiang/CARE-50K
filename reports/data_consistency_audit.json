@@ -1,0 +1,87 @@
+{
+  "n_rows": 5007,
+  "source_files": {
+    "raw_test.csv": {
+      "sha256": "072775e19aa42b9c8ab6193f7bbf330c04afe64e0ac427590c610d9419610e2f",
+      "bytes": 2055496
+    },
+    "canonicalized_raw_test.csv": {
+      "sha256": "d228d63cfd59d4b1e89f3095b3242ae0f4c99c7d9aeeaf53700e6a1c978ae794",
+      "bytes": 2035444
+    },
+    "answer-1711345359.2533984.json": {
+      "sha256": "360090803bf7b5e062d363f8a17b5fd674d6c4f892c80f8eb549febfd9cc832f",
+      "bytes": 8265925
+    },
+    "class_known.pth": {
+      "sha256": "4e68f21fa8d81c9b57ef70c455615dd237f88af633e7343ed4fa2a2e7c202cef",
+      "bytes": 228916647
+    },
+    "class_known.pkl": {
+      "sha256": "2223a4ee7c9ada06872655ef4cc1025380b72c4a55d03e6d66791b85709995dd",
+      "bytes": 1216
+    }
+  },
+  "upstream_args": {
+    "dim": 512,
+    "n_layer": 8,
+    "heads": 8,
+    "negative_slope": 0.2,
+    "data_path": "Data/USPTO-50K/canonicalized_raw_test.csv",
+    "seed": 2023,
+    "device": 1,
+    "checkpoint": "checkpoints/USPTO-50K/class_known.pth",
+    "token_ckpt": "checkpoints/USPTO-50K/class_known.pkl",
+    "use_class": true,
+    "max_len": 400,
+    "beams": 10,
+    "output_folder": "predicted_results/USPTO-50K",
+    "save_every": 1000
+  },
+  "row_alignment": {
+    "idx_sequential_0_to_5006": true,
+    "query_equals_canonicalized_test_row": 5007,
+    "reaction_class_matches_raw_and_canonicalized": 5007,
+    "patent_id_matches_raw_and_canonicalized": 5007,
+    "candidates_per_sample": 10,
+    "probabilities_per_sample": 10
+  },
+  "chemistry_equivalence": {
+    "raw_vs_canonicalized_reactants_identical": 5007,
+    "raw_vs_canonicalized_products_identical": 5007,
+    "gt_raw_vs_prediction_embedded_query_identical": 5007,
+    "interpretation": "The canonicalization step only reassigns atom-map numbers; it does not change molecules. Ground truth from raw_test.csv and the prediction file's embedded query describe the same reactions."
+  },
+  "uniqueness": {
+    "unique_patent_ids": 4196,
+    "duplicated_patent_ids": 586,
+    "max_repeat_per_patent_id": 9,
+    "unique_product_strings": 5003,
+    "rows_with_duplicate_product": 8,
+    "id_policy": "zero-padded CSV row index 000000..005006; all 5007 rows retained"
+  },
+  "leakage_audit": {
+    "atom_maps_in_predictions": 0,
+    "model_input": "UAlign InferenceDataset.get_augmented_products takes only the product side of '>>', calls clear_map_number(prod), then smiles2graph(prod, with_amap=False); reaction class supplied separately. No reactant SMILES used as input.",
+    "labels_used_only_for_scoring": true
+  },
+  "canonicalization": {
+    "backend": "wasm",
+    "rdkit_native_version": null,
+    "rdkitjs_wasm_version": "2026.09.2",
+    "atom_map_policy": "removed",
+    "fragment_order": "sorted by (length, lexicographic), UAlign canonical_smiles convention",
+    "stereochemistry": "preserved (isomeric SMILES)",
+    "invalid_smiles": "None",
+    "note": "Native CPython RDKit DLLs are blocked by the OS application-control policy; RDKit.js WASM from the same RDKit release family is used. Gold and predictions use the identical canonicalizer, so exact-match equivalence is unaffected."
+  },
+  "midterm_files": {
+    "status": "NOT_PRESENT_IN_WORKSPACE",
+    "detail": "No midterm split file, ground truth, 5007xTopK prediction file or checkpoint was found. Split/sample-level equality with the midterm cannot be proven from local files; only the 5007 count and the USPTO-50K identity can be established."
+  },
+  "outputs": {
+    "ground_truth": "real\\ground_truth.jsonl",
+    "normalized_predictions": "predictions\\ualign_class_known_normalized.jsonl",
+    "raw_official_predictions": "predictions\\ualign_class_known_raw.json"
+  }
+}

@@ -1,0 +1,51 @@
+project: retrosynthesis_top3_acceptance
+protocol_version: '2.0'
+freeze_date: '2026-11-03'
+primary_dataset:
+  name: USPTO-50K
+  test_size_expected: 5007
+  split: must_match_midterm_5007_exactly
+  reaction_class: known
+  reaction_class_is_input_feature: true
+  input: product_smiles_and_reaction_class
+  labels: reactant_set_smiles
+  product_atom_maps: remove_for_scoring; audit_mapping_in_model_inputs
+  compare_full_reactant_set: true
+  fragment_order_invariant: true
+  stereochemistry_preserved: true
+  charge_preserved: true
+  invalid_predictions: incorrect
+  denominator: all_5007_test_samples
+  # Original midterm implementation wins if scores would otherwise be incomparable
+  canonicalization: reproduce_midterm_exactly_and_report_rdkit_version
+  topk_duplicate_policy: explicitly_match_midterm; report_both_raw_and_dedup_if_unknown
+baselines:
+  MEGAN_published_top3_fraction: 0.82
+  GraphRetro_published_top3_fraction: 0.815
+  midterm_top3_reported_fraction: 0.83483
+  midterm_implied_correct: 4180
+acceptance:
+  improvement_interpretation: relative_percent
+  required_improvement_pct_strictly_greater_than: 3.0
+  comparator_policy: both_MEGAN_and_GraphRetro
+  dominant_comparator: MEGAN
+  required_top3_fraction_strictly_greater_than: 0.8446
+  minimum_correct_for_5007: 4229
+  minimum_net_additional_correct_vs_midterm: 49
+  recommended_top3_fraction: 0.85
+  compare_using_exact_counts_not_rounded_percentages: true
+  note: published_baseline_comparison_and_same_split_reproduced_baselines_report_separately
+research_integrity:
+  no_test_label_training: true
+  no_test_based_model_selection: true
+  no_use_gt_for_candidate_generation: true
+  audit_pretrained_model_exposure_to_test_examples: true
+  provenance_must_record: [upstream_repo, upstream_git_commit, checkpoint_sha256, raw_data_sha256, split_sha256, inference_command, license, rdkit_version, scorer_version]
+  report_public_checkpoint_as_reproduction_not_original_method: true
+priority:
+  - UAlign_official_class_known_precomputed_predictions
+  - UAlign_official_class_known_checkpoint_inference
+  - Graph2Edits_official_class_known_checkpoint_or_reproduce
+  - LocalRetro_class_known
+  - NAG2G_class_known
+  - midterm_plus_new_model_fusion_only_if_needed

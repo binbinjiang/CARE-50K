@@ -1,0 +1,15 @@
+{
+  "name": "rdkitjs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@rdkit/rdkit": "^2026.9.2"
+  }
+}

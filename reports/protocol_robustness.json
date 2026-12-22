@@ -1,0 +1,47 @@
+{
+  "n_samples": 5007,
+  "purpose": "verify the exact-match result is invariant to canonicalization policy",
+  "configurations": {
+    "whole|raw": {
+      "topk_correct": {
+        "1": 3315,
+        "3": 4351,
+        "5": 4601,
+        "10": 4762
+      },
+      "top3_fraction": 0.8689834232075095
+    },
+    "whole|unique": {
+      "topk_correct": {
+        "1": 3315,
+        "3": 4353,
+        "5": 4604,
+        "10": 4762
+      },
+      "top3_fraction": 0.8693828639904134
+    },
+    "per-fragment|raw": {
+      "topk_correct": {
+        "1": 3315,
+        "3": 4351,
+        "5": 4601,
+        "10": 4762
+      },
+      "top3_fraction": 0.8689834232075095
+    },
+    "per-fragment|unique": {
+      "topk_correct": {
+        "1": 3315,
+        "3": 4353,
+        "5": 4604,
+        "10": 4762
+      },
+      "top3_fraction": 0.8693828639904134
+    }
+  },
+  "top3_correct_set": [
+    4351,
+    4353
+  ],
+  "note": "Whole-molecule + raw slots is the official UAlign protocol and the headline acceptance number. Other configurations are diagnostics."
+}

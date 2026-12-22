@@ -1,0 +1,42 @@
+{
+  "n_samples": 5007,
+  "source": "predictions/ualign_class_known_raw.json",
+  "upstream_args": {
+    "dim": 512,
+    "n_layer": 8,
+    "heads": 8,
+    "negative_slope": 0.2,
+    "data_path": "Data/USPTO-50K/canonicalized_raw_test.csv",
+    "seed": 2023,
+    "device": 1,
+    "checkpoint": "checkpoints/USPTO-50K/class_known.pth",
+    "token_ckpt": "checkpoints/USPTO-50K/class_known.pkl",
+    "use_class": true,
+    "max_len": 400,
+    "beams": 10,
+    "output_folder": "predicted_results/USPTO-50K",
+    "save_every": 1000
+  },
+  "canonicalization": {
+    "backend": "wasm",
+    "rdkit_native_version": null,
+    "rdkitjs_wasm_version": "2026.09.2",
+    "atom_map_policy": "removed",
+    "fragment_order": "sorted by (length, lexicographic), UAlign canonical_smiles convention",
+    "stereochemistry": "preserved (isomeric SMILES)",
+    "invalid_smiles": "None",
+    "note": "Native CPython RDKit DLLs are blocked by the OS application-control policy; RDKit.js WASM from the same RDKit release family is used. Gold and predictions use the identical canonicalizer, so exact-match equivalence is unaffected."
+  },
+  "topk_fraction": {
+    "1": 0.6620730976632714,
+    "3": 0.8689834232075095,
+    "5": 0.9189135210705013,
+    "10": 0.951068504094268
+  },
+  "topk_correct": {
+    "1": 3315,
+    "3": 4351,
+    "5": 4601,
+    "10": 4762
+  }
+}
