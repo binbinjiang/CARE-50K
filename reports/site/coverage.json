@@ -1,0 +1,539 @@
+{
+  "alpha": 0.25,
+  "margins": {
+    "primary": 0.0,
+    "conservative": 0.75
+  },
+  "seeds": [
+    11,
+    29,
+    47,
+    71,
+    101
+  ],
+  "validation": {
+    "primary": {
+      "scores": {
+        "rank_only": {
+          "hits": 3500,
+          "gain": 57,
+          "loss": 37,
+          "net": 20,
+          "p": 0.04945006525317994
+        },
+        "previous": {
+          "hits": 3480,
+          "gain": 0,
+          "loss": 0,
+          "net": 0,
+          "p": 1.0
+        },
+        "site11": {
+          "hits": 3504,
+          "gain": 60,
+          "loss": 36,
+          "net": 24,
+          "p": 0.018433352931462543
+        },
+        "site29": {
+          "hits": 3505,
+          "gain": 61,
+          "loss": 36,
+          "net": 25,
+          "p": 0.014389633007095661
+        },
+        "site47": {
+          "hits": 3505,
+          "gain": 61,
+          "loss": 36,
+          "net": 25,
+          "p": 0.014389633007095661
+        },
+        "site71": {
+          "hits": 3504,
+          "gain": 60,
+          "loss": 36,
+          "net": 24,
+          "p": 0.018433352931462543
+        },
+        "site101": {
+          "hits": 3505,
+          "gain": 61,
+          "loss": 36,
+          "net": 25,
+          "p": 0.014389633007095661
+        },
+        "site": {
+          "hits": 3505,
+          "gain": 61,
+          "loss": 36,
+          "net": 25,
+          "p": 0.014389633007095661
+        },
+        "control11": {
+          "hits": 3500,
+          "gain": 58,
+          "loss": 38,
+          "net": 20,
+          "p": 0.05191052214883845
+        },
+        "control29": {
+          "hits": 3499,
+          "gain": 57,
+          "loss": 38,
+          "net": 19,
+          "p": 0.06421280662713101
+        },
+        "control47": {
+          "hits": 3499,
+          "gain": 57,
+          "loss": 38,
+          "net": 19,
+          "p": 0.06421280662713101
+        },
+        "control71": {
+          "hits": 3500,
+          "gain": 59,
+          "loss": 39,
+          "net": 20,
+          "p": 0.054390558277088406
+        },
+        "control101": {
+          "hits": 3500,
+          "gain": 58,
+          "loss": 38,
+          "net": 20,
+          "p": 0.05191052214883845
+        },
+        "control": {
+          "hits": 3499,
+          "gain": 57,
+          "loss": 38,
+          "net": 19,
+          "p": 0.06421280662713101
+        }
+      },
+      "swaps": {
+        "rank_only": 1470,
+        "previous": 0,
+        "site11": 1490,
+        "site29": 1493,
+        "site47": 1492,
+        "site71": 1491,
+        "site101": 1491,
+        "site": 1492,
+        "control11": 1489,
+        "control29": 1487,
+        "control47": 1489,
+        "control71": 1496,
+        "control101": 1491,
+        "control": 1489
+      },
+      "comparisons": {
+        "previous": {
+          "ensemble": {
+            "hits": 3505,
+            "gain": 61,
+            "loss": 36,
+            "net": 25,
+            "p": 0.014389633007095661
+          },
+          "paired": [
+            {
+              "hits": 3504,
+              "gain": 60,
+              "loss": 36,
+              "net": 24,
+              "p": 0.018433352931462543
+            },
+            {
+              "hits": 3505,
+              "gain": 61,
+              "loss": 36,
+              "net": 25,
+              "p": 0.014389633007095661
+            },
+            {
+              "hits": 3505,
+              "gain": 61,
+              "loss": 36,
+              "net": 25,
+              "p": 0.014389633007095661
+            },
+            {
+              "hits": 3504,
+              "gain": 60,
+              "loss": 36,
+              "net": 24,
+              "p": 0.018433352931462543
+            },
+            {
+              "hits": 3505,
+              "gain": 61,
+              "loss": 36,
+              "net": 25,
+              "p": 0.014389633007095661
+            }
+          ]
+        },
+        "rank_only": {
+          "ensemble": {
+            "hits": 3505,
+            "gain": 6,
+            "loss": 1,
+            "net": 5,
+            "p": 0.125
+          },
+          "paired": [
+            {
+              "hits": 3504,
+              "gain": 6,
+              "loss": 2,
+              "net": 4,
+              "p": 0.2890625
+            },
+            {
+              "hits": 3505,
+              "gain": 6,
+              "loss": 1,
+              "net": 5,
+              "p": 0.125
+            },
+            {
+              "hits": 3505,
+              "gain": 6,
+              "loss": 1,
+              "net": 5,
+              "p": 0.125
+            },
+            {
+              "hits": 3504,
+              "gain": 6,
+              "loss": 2,
+              "net": 4,
+              "p": 0.2890625
+            },
+            {
+              "hits": 3505,
+              "gain": 6,
+              "loss": 1,
+              "net": 5,
+              "p": 0.125
+            }
+          ]
+        },
+        "control": {
+          "ensemble": {
+            "hits": 3505,
+            "gain": 8,
+            "loss": 2,
+            "net": 6,
+            "p": 0.109375
+          },
+          "paired": [
+            {
+              "hits": 3504,
+              "gain": 6,
+              "loss": 2,
+              "net": 4,
+              "p": 0.2890625
+            },
+            {
+              "hits": 3505,
+              "gain": 7,
+              "loss": 1,
+              "net": 6,
+              "p": 0.0703125
+            },
+            {
+              "hits": 3505,
+              "gain": 8,
+              "loss": 2,
+              "net": 6,
+              "p": 0.109375
+            },
+            {
+              "hits": 3504,
+              "gain": 5,
+              "loss": 1,
+              "net": 4,
+              "p": 0.21875
+            },
+            {
+              "hits": 3505,
+              "gain": 6,
+              "loss": 1,
+              "net": 5,
+              "p": 0.125
+            }
+          ]
+        }
+      }
+    },
+    "conservative": {
+      "scores": {
+        "rank_only": {
+          "hits": 3494,
+          "gain": 21,
+          "loss": 7,
+          "net": 14,
+          "p": 0.012540951371192932
+        },
+        "previous": {
+          "hits": 3480,
+          "gain": 0,
+          "loss": 0,
+          "net": 0,
+          "p": 1.0
+        },
+        "site11": {
+          "hits": 3498,
+          "gain": 24,
+          "loss": 6,
+          "net": 18,
+          "p": 0.001430906355381012
+        },
+        "site29": {
+          "hits": 3498,
+          "gain": 24,
+          "loss": 6,
+          "net": 18,
+          "p": 0.001430906355381012
+        },
+        "site47": {
+          "hits": 3497,
+          "gain": 24,
+          "loss": 7,
+          "net": 17,
+          "p": 0.003326892852783203
+        },
+        "site71": {
+          "hits": 3498,
+          "gain": 24,
+          "loss": 6,
+          "net": 18,
+          "p": 0.001430906355381012
+        },
+        "site101": {
+          "hits": 3498,
+          "gain": 24,
+          "loss": 6,
+          "net": 18,
+          "p": 0.001430906355381012
+        },
+        "site": {
+          "hits": 3498,
+          "gain": 24,
+          "loss": 6,
+          "net": 18,
+          "p": 0.001430906355381012
+        },
+        "control11": {
+          "hits": 3495,
+          "gain": 23,
+          "loss": 8,
+          "net": 15,
+          "p": 0.010673840530216694
+        },
+        "control29": {
+          "hits": 3497,
+          "gain": 25,
+          "loss": 8,
+          "net": 17,
+          "p": 0.004551384132355452
+        },
+        "control47": {
+          "hits": 3497,
+          "gain": 25,
+          "loss": 8,
+          "net": 17,
+          "p": 0.004551384132355452
+        },
+        "control71": {
+          "hits": 3495,
+          "gain": 24,
+          "loss": 9,
+          "net": 15,
+          "p": 0.013530986849218607
+        },
+        "control101": {
+          "hits": 3497,
+          "gain": 24,
+          "loss": 7,
+          "net": 17,
+          "p": 0.003326892852783203
+        },
+        "control": {
+          "hits": 3497,
+          "gain": 25,
+          "loss": 8,
+          "net": 17,
+          "p": 0.004551384132355452
+        }
+      },
+      "swaps": {
+        "rank_only": 557,
+        "previous": 0,
+        "site11": 590,
+        "site29": 594,
+        "site47": 595,
+        "site71": 595,
+        "site101": 593,
+        "site": 593,
+        "control11": 599,
+        "control29": 599,
+        "control47": 607,
+        "control71": 605,
+        "control101": 597,
+        "control": 600
+      },
+      "comparisons": {
+        "previous": {
+          "ensemble": {
+            "hits": 3498,
+            "gain": 24,
+            "loss": 6,
+            "net": 18,
+            "p": 0.001430906355381012
+          },
+          "paired": [
+            {
+              "hits": 3498,
+              "gain": 24,
+              "loss": 6,
+              "net": 18,
+              "p": 0.001430906355381012
+            },
+            {
+              "hits": 3498,
+              "gain": 24,
+              "loss": 6,
+              "net": 18,
+              "p": 0.001430906355381012
+            },
+            {
+              "hits": 3497,
+              "gain": 24,
+              "loss": 7,
+              "net": 17,
+              "p": 0.003326892852783203
+            },
+            {
+              "hits": 3498,
+              "gain": 24,
+              "loss": 6,
+              "net": 18,
+              "p": 0.001430906355381012
+            },
+            {
+              "hits": 3498,
+              "gain": 24,
+              "loss": 6,
+              "net": 18,
+              "p": 0.001430906355381012
+            }
+          ]
+        },
+        "rank_only": {
+          "ensemble": {
+            "hits": 3498,
+            "gain": 5,
+            "loss": 1,
+            "net": 4,
+            "p": 0.21875
+          },
+          "paired": [
+            {
+              "hits": 3498,
+              "gain": 5,
+              "loss": 1,
+              "net": 4,
+              "p": 0.21875
+            },
+            {
+              "hits": 3498,
+              "gain": 5,
+              "loss": 1,
+              "net": 4,
+              "p": 0.21875
+            },
+            {
+              "hits": 3497,
+              "gain": 4,
+              "loss": 1,
+              "net": 3,
+              "p": 0.375
+            },
+            {
+              "hits": 3498,
+              "gain": 5,
+              "loss": 1,
+              "net": 4,
+              "p": 0.21875
+            },
+            {
+              "hits": 3498,
+              "gain": 5,
+              "loss": 1,
+              "net": 4,
+              "p": 0.21875
+            }
+          ]
+        },
+        "control": {
+          "ensemble": {
+            "hits": 3498,
+            "gain": 3,
+            "loss": 2,
+            "net": 1,
+            "p": 1.0
+          },
+          "paired": [
+            {
+              "hits": 3498,
+              "gain": 4,
+              "loss": 1,
+              "net": 3,
+              "p": 0.375
+            },
+            {
+              "hits": 3498,
+              "gain": 3,
+              "loss": 2,
+              "net": 1,
+              "p": 1.0
+            },
+            {
+              "hits": 3497,
+              "gain": 3,
+              "loss": 3,
+              "net": 0,
+              "p": 1.0
+            },
+            {
+              "hits": 3498,
+              "gain": 4,
+              "loss": 1,
+              "net": 3,
+              "p": 0.375
+            },
+            {
+              "hits": 3498,
+              "gain": 2,
+              "loss": 1,
+              "net": 1,
+              "p": 1.0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "files": {
+    "reports/site/lock.json": "87fce0393a6399ea32eb2f436bffa95693ba95384187a00df3c64f14b64e52b9",
+    "scripts/site_final.py": "003f1cdd953bcb62519ebddc7d9be48346e88e16e800331a78196b612e62dfff",
+    "reports/site/validation.csv": "e5838072dae34f72f9189f14d81107450e00c37d014af18c369701f3bce17787",
+    "reports/site/val_conservative.csv": "52b177ba8470b6b79e6579050a5cfa5e35e35f5ba719267218d0c744fdba6a52",
+    "reports/site/val_primary.csv": "1ba81e0fc2ff9ddc993b72b3695af771cb38e98c0e697775ac4a2f9330e04dce"
+  }
+}
