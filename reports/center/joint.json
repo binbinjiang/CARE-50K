@@ -1,0 +1,25 @@
+{
+  "mode": "joint",
+  "aux_weight": 0.12,
+  "positive_weight": 6,
+  "seed": 2026,
+  "n": 40004,
+  "batches": 834,
+  "parameters": 87649,
+  "base": "c60ae448bbbc82eec00d9da99cad53fb4bdb2b990f5bb0e14120aa1a9313dfdb",
+  "source": "d02bf325ee4839aa9b78546eaf3dab4f6f4d4a567c82a5e5a7e966fdee87d6eb",
+  "weights": "e453ffc8ffa5ff3484c32381f7d79908618502d022c2bcd35c104ed5b232933b",
+  "train": "5d3e9792730c872e1661f9432d0abfa6fc7951e4939bdea361619a00126ee8c2",
+  "gpu": "NVIDIA GeForce RTX 4070 Ti",
+  "means": [
+    0.011641796678304672,
+    0.18206635117530823
+  ],
+  "validation_sites": {
+    "positive": 9377,
+    "labeled": 129759,
+    "with_sites": 5001,
+    "hit1": 4433,
+    "hit3": 4911
+  }
+}

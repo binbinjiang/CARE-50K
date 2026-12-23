@@ -1,4 +1,7 @@
 # CARE-50K
+
+> 本分支为反应中心监督与风险约束融合实验。请先阅读[实验结果与复核方法](reports/center/README.md)及[消融分析](reports/center/method.md)。下方为原验收版本，保留作对照。
+
 已知反应类别下的单步逆合成。项目在 [UAlign](https://github.com/zengkaipeng/UAlign/tree/536f7a6055908e047e6b6e0b9663f5b162bb7491) 公开权重基础上微调生成模型，加入类别门控原子适配器，使用两种原子读取起点和分段候选融合。
 
 ## 交付材料
